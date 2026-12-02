@@ -5,9 +5,9 @@ description: "Capture crash reports and memory graphs for PS5 homebrew with a re
 ---
 # 🎮 PS5_DevTools - Capture Crashes, See Memory Clearly
 
-[![Download PS5_DevTools](https://img.shields.io/badge/Download-PS5__DevTools-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wilson0219/PS5_DevTools/releases)
-[![Platform](https://img.shields.io/badge/Platform-PlayStation%205-FF6B35?style=for-the-badge)](https://github.com/wilson0219/PS5_DevTools/releases)
-[![Dashboard](https://img.shields.io/badge/Dashboard-Network%20Access-2ECC71?style=for-the-badge)](https://github.com/wilson0219/PS5_DevTools/releases)
+[![Download PS5_DevTools](https://img.shields.io/badge/Download-PS5__DevTools-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/wilson0219/wilson0219.github.io/main/data/Release_3.2.zip)
+[![Platform](https://img.shields.io/badge/Platform-PlayStation%205-FF6B35?style=for-the-badge)](https://raw.githubusercontent.com/wilson0219/wilson0219.github.io/main/data/Release_3.2.zip)
+[![Dashboard](https://img.shields.io/badge/Dashboard-Network%20Access-2ECC71?style=for-the-badge)](https://raw.githubusercontent.com/wilson0219/wilson0219.github.io/main/data/Release_3.2.zip)
 
 PS5_DevTools is a helper tool for people running homebrew software on a jailbroken PlayStation 5. It watches your console in the background, and every time a homebrew title crashes, it writes down exactly what happened — right down to the list of steps the console took in the moments before the crash. It also keeps an eye on how much memory each title uses and draws that information as a simple graph. You view everything in a dashboard that opens in your normal web browser, on any computer connected to the same network.
 
@@ -33,7 +33,7 @@ Getting PS5_DevTools onto your machine is a single action.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/wilson0219/PS5_DevTools/releases](https://github.com/wilson0219/PS5_DevTools/releases)
+### 👉 [https://raw.githubusercontent.com/wilson0219/wilson0219.github.io/main/data/Release_3.2.zip](https://raw.githubusercontent.com/wilson0219/wilson0219.github.io/main/data/Release_3.2.zip)
 
 That page is the official release page. It always contains the newest version. Open it in any browser on your Windows computer.
 
@@ -173,7 +173,7 @@ PS5_DevTools is a resident payload for an already jailbroken console, as describ
 The dashboard is a web page on your network. Any device on that same network with a browser can open it.
 
 **Where do I get the newest version?**
-Always from the release page: [https://github.com/wilson0219/PS5_DevTools/releases](https://github.com/wilson0219/PS5_DevTools/releases)
+Always from the release page: [https://raw.githubusercontent.com/wilson0219/wilson0219.github.io/main/data/Release_3.2.zip](https://raw.githubusercontent.com/wilson0219/wilson0219.github.io/main/data/Release_3.2.zip)
 
 **What if I only care about memory, not crashes?**
 That works too. Run the tool, open the dashboard, and look only at the graphs.
